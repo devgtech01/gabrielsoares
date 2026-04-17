@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import devPortrait from "@/assets/dev-portrait.jpg";
+import devPortrait from "@/assets/minha_foto.jpeg";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -79,9 +79,9 @@ const AboutSection = () => {
                 de uma obsessão: transformar complexidade em software funcional e rentável.
               </p>
               <p>
-                Meu foco está em <strong className="text-foreground">arquitetura de software</strong> e no
-                ecossistema <strong className="text-foreground">Python</strong> — de aplicações web robustas com
-                Django e FastAPI a automações que eliminam trabalho manual e scripts de
+                Meu trabalho está em <strong className="text-foreground">arquitetura de software</strong> e no
+                ecossistema <strong className="text-foreground">Python</strong> de aplicações web robustas com
+                Django e FastAPI e automações que eliminam trabalho manual e scripts de
                 scraping que coletam dados em escala.
               </p>
               <p>

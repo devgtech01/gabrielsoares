@@ -3,6 +3,7 @@ import Lenis from "@studio-freight/lenis";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import AboutSection from "@/components/AboutSection";
+import SiteTypesSection from "@/components/SiteTypesSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import FooterSection from "@/components/FooterSection";
 
@@ -45,6 +46,7 @@ const Index = () => {
       <Navbar />
       <HeroSection />
       <AboutSection />
+      <SiteTypesSection />
       <ProjectsSection />
       <FooterSection />
     </main>

@@ -19,7 +19,7 @@ const projects: Project[] = [
   {
     title: "Leitor de Boletos IA",
     description:
-      "SaaS que utiliza inteligência artificial para ler, interpretar e organizar boletos bancários automaticamente — eliminando erros manuais e acelerando processos financeiros.",
+      "SaaS que utiliza inteligência artificial para ler, interpretar e organizar boletos bancários automaticamente eliminando erros manuais e acelerando processos financeiros.",
     image: projectBoletos,
     tags: ["Python", "SaaS", "Inteligência Artificial"],
     span: "md:col-span-2 md:row-span-2",
@@ -38,6 +38,30 @@ const projects: Project[] = [
       "Criação de conteúdo técnico no Instagram e desenvolvimento de scripts de automação e web scraping para coleta de dados em escala.",
     image: projectAutomation,
     tags: ["Selenium", "Playwright", "Web Scraping", "Conteúdo Tech"],
+    span: "md:col-span-1 md:row-span-1",
+  },
+  {
+    title: "Bot Clube do Desconto GM",
+    description:
+      "Bot de marketing de afiliados para WhatsApp. Realiza a captura e envio automatizado de cupons e promoções para os grupos.",
+    image: projectAutomation,
+    tags: ["WhatsApp Bot", "Node.js", "Automação", "Baileys"],
+    span: "md:col-span-1 md:row-span-1",
+  },
+  {
+    title: "VemDeBus",
+    description:
+      "Aplicação PHP para busca e compra de passagens rodoviárias. Integrada à API da QueroPassagem, com autenticação, cache local e Tailwind CSS.",
+    image: projectBoletos,
+    tags: ["PHP", "API", "Web Dev", "Tailwind CSS"],
+    span: "md:col-span-1 md:row-span-1",
+  },
+  {
+    title: "MyFinance",
+    description:
+      "Aplicação web de gestão financeira 100% focada em privacidade (cliente-side). Gráficos interativos com Chart.js e categorização automática via CSV.",
+    image: projectPdf,
+    tags: ["JavaScript", "HTML/CSS", "Gestão Financeira"],
     span: "md:col-span-1 md:row-span-1",
   },
 ];
@@ -60,19 +84,20 @@ const ProjectCard = ({ project }: { project: Project }) => {
         <div className="absolute inset-0 bg-gradient-to-t from-card via-card/60 to-transparent" />
       </div>
 
-      {/* Content overlay */}
-      <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8">
-        <div className="flex flex-wrap gap-2 mb-4">
-          {project.tags.map((tag) => (
-            <span
-              key={tag}
-              className="px-3 py-1 text-xs font-body tracking-wider uppercase bg-primary/10 text-primary border border-primary/20 rounded-full"
-            >
-              {tag}
-            </span>
-          ))}
-        </div>
+      {/* Tags top overlay */}
+      <div className="absolute top-6 left-6 right-16 flex flex-wrap gap-2 z-10">
+        {project.tags.map((tag) => (
+          <span
+            key={tag}
+            className="px-3 py-1 text-[10px] sm:text-xs font-body font-medium tracking-wider uppercase bg-gradient-to-r from-primary/20 to-primary/5 border border-primary/30 backdrop-blur-md text-white rounded-full shadow-[0_4px_10px_rgba(0,0,0,0.3)] transition-all duration-300"
+          >
+            {tag}
+          </span>
+        ))}
+      </div>
 
+      {/* Content overlay bottom */}
+      <div className="absolute bottom-0 left-0 right-0 p-6 md:p-8 z-10">
         <h3 className="font-display text-2xl md:text-3xl font-bold mb-2 group-hover:text-primary transition-colors duration-300">
           {project.title}
         </h3>

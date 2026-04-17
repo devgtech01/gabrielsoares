@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import ContactForm from "./ContactForm";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -47,12 +48,12 @@ const FooterSection = () => {
     <footer
       ref={sectionRef}
       id="contato"
-      className="relative min-h-screen flex flex-col justify-center items-center px-6 md:px-16 lg:px-24 border-t border-border/20"
+      className="relative min-h-screen flex flex-col justify-center items-center py-24 px-6 md:px-16 lg:px-24 border-t border-border/20"
     >
       {/* Background glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full bg-primary/5 blur-[150px] pointer-events-none" />
 
-      <div className="relative z-10 text-center max-w-4xl">
+      <div className="relative z-10 text-center max-w-4xl w-full">
         <p className="footer-reveal font-body text-sm tracking-[0.3em] uppercase text-primary mb-6">
           Vamos conversar?
         </p>
@@ -63,31 +64,21 @@ const FooterSection = () => {
           <span className="text-gradient-accent italic">em mente?</span>
         </h2>
 
-        <p className="footer-reveal font-body text-lg text-muted-foreground max-w-lg mx-auto mb-12">
-          Estou disponível para novos desafios — de MVPs a sistemas complexos.
-          Manda um alô e vamos transformar sua ideia em software.
+        <p className="footer-reveal font-body text-lg text-muted-foreground max-w-lg mx-auto mb-16">
+          Estou disponível para novos desafios, de MVPs a sistemas complexos. 
+          Mande uma mensagem com sua dúvida ou solicitação de orçamento.
         </p>
 
-        <div className="footer-reveal flex flex-col sm:flex-row items-center justify-center gap-6 mb-20">
-          <a
-            href="mailto:contato@gabrielsoares.dev"
-            onMouseMove={handleMagneticMove}
-            onMouseLeave={handleMagneticLeave}
-            className="magnetic-btn inline-flex items-center gap-3 px-10 py-5 bg-primary text-primary-foreground font-body font-medium text-sm tracking-wider uppercase rounded-full glow-box hover:brightness-110 transition-all duration-300"
-          >
-            Enviar e-mail
-            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="transform -rotate-45">
-              <path d="M1 8h14M9 2l6 6-6 6" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
-            </svg>
-          </a>
+        <div className="footer-reveal mb-20 w-full">
+          <ContactForm />
         </div>
 
         {/* Social links */}
         <div className="footer-reveal flex items-center justify-center gap-8">
           {[
-            { label: "GitHub", href: "https://github.com/gabrielsoaresdev" },
-            { label: "Instagram", href: "https://instagram.com/devgtech" },
-            { label: "LinkedIn", href: "https://linkedin.com/in/gabrielsoaresferreira" },
+            { label: "GitHub", href: "https://github.com/devgtech01" },
+            { label: "Instagram", href: "https://www.instagram.com/devgtech_/" },
+            { label: "LinkedIn", href: "https://www.linkedin.com/in/gabriel-soares-devgtechg/" },
           ].map((link) => (
             <a
               key={link.label}

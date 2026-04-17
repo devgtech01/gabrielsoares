@@ -16,12 +16,13 @@ const Navbar = () => {
       }`}
     >
       <a href="#" className="font-display text-lg font-bold tracking-tight">
-        GSF<span className="text-primary">.</span>
+        DEVGTECH<span className="text-primary">.</span>
       </a>
 
       <div className="hidden md:flex items-center gap-8">
         {[
           { label: "Sobre", href: "#sobre" },
+          { label: "Serviços", href: "#servicos" },
           { label: "Projetos", href: "#projetos" },
           { label: "Contato", href: "#contato" },
         ].map((item) => (

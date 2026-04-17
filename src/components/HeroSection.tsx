@@ -56,7 +56,7 @@ const HeroSection = () => {
       {/* Ambient glow */}
       <div className="absolute top-1/3 -left-32 w-96 h-96 rounded-full bg-primary/5 blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/4 right-0 w-80 h-80 rounded-full bg-primary/3 blur-[100px] pointer-events-none" />
-
+    
       <div className="relative z-10 max-w-6xl">
         <div
           ref={lineRef}
@@ -64,7 +64,7 @@ const HeroSection = () => {
         />
 
         <p className="font-body text-sm tracking-[0.3em] uppercase text-muted-foreground mb-6">
-          Desenvolvedor de Software
+          Desenvolvedor
         </p>
 
         <h1
@@ -73,9 +73,7 @@ const HeroSection = () => {
         >
           Gabriel
           <br />
-          <span className="text-gradient-accent">Soares</span>
-          <br />
-          Ferreira
+          <span className="text-gradient-accent italic">Soares</span>
         </h1>
 
         <p
