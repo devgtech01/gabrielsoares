@@ -43,7 +43,7 @@ const AboutSection = () => {
               <div className="relative overflow-hidden rounded-2xl border border-border/30">
                 <img
                   src={devPortrait}
-                  alt="Gabriel Soares Ferreira"
+                  alt="Gabriel Soares"
                   loading="lazy"
                   width={800}
                   height={1024}

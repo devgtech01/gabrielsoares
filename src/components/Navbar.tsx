@@ -16,7 +16,7 @@ const Navbar = () => {
       }`}
     >
       <a href="#" className="font-display text-lg font-bold tracking-tight">
-        DEVGTECH<span className="text-primary">.</span>
+        Gabriel Soares<span className="text-primary">.</span>
       </a>
 
       <div className="hidden md:flex items-center gap-8">

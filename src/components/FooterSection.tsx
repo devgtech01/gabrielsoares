@@ -98,7 +98,7 @@ const FooterSection = () => {
       {/* Bottom bar */}
       <div className="absolute bottom-8 left-0 right-0 px-6 md:px-16 lg:px-24">
         <div className="flex items-center justify-between text-xs text-muted-foreground font-body">
-          <span>© {new Date().getFullYear()} Gabriel Soares Ferreira</span>
+          <span>© {new Date().getFullYear()} Gabriel Soares</span>
           <span className="hidden md:block">Feito com obsessão por detalhes</span>
         </div>
       </div>
